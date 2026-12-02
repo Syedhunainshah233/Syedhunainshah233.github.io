@@ -18,6 +18,14 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 - Links to privacy and terms from the home page (`/index.html`) and from the app's own page.
 - An entry for every page in `/sitemap.xml`, each with a `<lastmod>` (YYYY-MM-DD). Update `lastmod` whenever a page changes.
 
+## Ads (all apps)
+- Apps use **Google AdMob** with **Unity Ads** through AdMob mediation.
+- Every privacy policy must name Google AdMob and Unity Ads, say they may collect the advertising ID, IP address and device/ad-interaction data, and link to
+  https://policies.google.com/technologies/ads and https://unity.com/legal/game-player-and-app-user-privacy-policy
+- Every terms page must have an "Ads" section saying the app is free and supported by AdMob and its mediation partners, including Unity Ads.
+- Never write "no ads" on a page or policy for an app that shows ads.
+- If another ad network is added, add it to the policies and add its lines to app-ads.txt.
+
 ## app-ads.txt
 - Keep `google.com, pub-8064134362670148, DIRECT, f08c47fec0942fa0` as the first record. One file covers all apps.
 - Do not add duplicate lines.
