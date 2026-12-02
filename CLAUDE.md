@@ -1,0 +1,34 @@
+# SyedTechdevelopers app pages: fixed rules
+
+This repo is the GitHub Pages site https://syedhunainshah233.github.io/ (app-ads.txt, app pages, privacy policies, terms).
+Follow these rules every time you create or edit an app page, privacy policy, terms or any other legal page, here or in another repo of this account.
+
+## Always use
+- Developer / company name: **SyedTechdevelopers** (exactly this spelling: capital S, capital T, ends with "s").
+  Never write a personal name such as "Syed Hunain" or "Syed Hunain Shah" as the developer.
+- Contact email: **syedhunainshah120@gmail.com**, as a clickable `mailto:` link on every privacy, terms, disclaimer, delete-data and contact page.
+- Footer: `© <year> SyedTechdevelopers`
+- Package names for new apps: `com.syedtechdevelopers.<appname>` (lowercase, no spaces).
+  Known exception: Private Browser was already built as `com.syedtechdeveloper.privatebrowser` (no "s"); keep it unless the app's applicationId is changed.
+
+## Each app needs
+- `/<app>/index.html`, `/<app>/privacy.html`, `/<app>/terms.html` (plus `delete-data.html` if users can request deletion).
+- The package name written in the privacy policy (inside `<code>`).
+- An effective date on privacy and terms pages.
+- Links to privacy and terms from the home page (`/index.html`) and from the app's own page.
+- An entry for every page in `/sitemap.xml`, each with a `<lastmod>` (YYYY-MM-DD). Update `lastmod` whenever a page changes.
+
+## app-ads.txt
+- Keep `google.com, pub-8064134362670148, DIRECT, f08c47fec0942fa0` as the first record. One file covers all apps.
+- Do not add duplicate lines.
+
+## Current apps
+| App | Folder / repo | Package | Status |
+|---|---|---|---|
+| Hisaabi | repo `hisaabi` (docs/) | com.syedhunain.hisaabi | live |
+| Karachi Mafia | karachi-mafia/ | com.syedtechdevelopers.karachimafia | |
+| TubeRank SEO | tuberank-seo/ | com.syedtechdevelopers.tuberankseo | live |
+| Image Enhancer Pro – AI 4K | image-enhancer-pro/ | com.syedtechdevelopers.imageenhancerpro | live |
+| Battle Quiz – UC Game | uc-quiz/ | com.battlequiz.battle_quiz | |
+| Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | coming soon |
+| Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
