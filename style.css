@@ -54,3 +54,5 @@ li { margin: 4px 0; }
 }
 .btn:hover { background: var(--emerald-deep); color: var(--ivory); }
 footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 0 40px; }
+
+code{overflow-wrap:anywhere;word-break:break-word}
