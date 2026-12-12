@@ -41,4 +41,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | coming soon |
 | ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlinkpc | testing (test ads) |
 | SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
+| SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | testing (test ads) |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
