@@ -1,4 +1,5 @@
-# AdMob (all apps)
+# AdMob (all apps) – new account (Dec 2026) first, old account kept below
+google.com, pub-7604050653942088, DIRECT, f08c47fec0942fa0
 google.com, pub-8064134362670148, DIRECT, f08c47fec0942fa0
 
 # Unity Ads (via AdMob mediation) - all apps. Source: Unity dashboard > Organization > App-ads.txt
