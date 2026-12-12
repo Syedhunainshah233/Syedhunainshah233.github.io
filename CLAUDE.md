@@ -27,7 +27,8 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 - If another ad network is added, add it to the policies and add its lines to app-ads.txt.
 
 ## app-ads.txt
-- Keep `google.com, pub-8064134362670148, DIRECT, f08c47fec0942fa0` as the first record. One file covers all apps.
+- Keep `google.com, pub-7604050653942088, DIRECT, f08c47fec0942fa0` as the first record. One file covers all apps.
+- The old AdMob account `pub-8064134362670148` was closed in Dec 2026: never add it back.
 - Do not add duplicate lines.
 
 ## Current apps
