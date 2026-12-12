@@ -40,4 +40,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Battle Quiz – UC Game | uc-quiz/ | com.battlequiz.battle_quiz | |
 | Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | coming soon |
 | ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlink | testing (test ads) |
+| SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
