@@ -39,4 +39,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Image Enhancer Pro – AI 4K | image-enhancer-pro/ | com.syedtechdevelopers.imageenhancerpro | live |
 | Battle Quiz – UC Game | uc-quiz/ | com.battlequiz.battle_quiz | |
 | Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | coming soon |
+| ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlink | testing (test ads) |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
