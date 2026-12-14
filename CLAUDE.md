@@ -43,4 +43,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlinkpc | testing (test ads) |
 | SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
 | SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | testing (test ads) |
+| Karachi Jobs : Job Search | repo `Karachi-Jobs-Job-Search` (docs/) | com.syedtechdevelopers.karachijobs | coming soon (app not built yet) |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
