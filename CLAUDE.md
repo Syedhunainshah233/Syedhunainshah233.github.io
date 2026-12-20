@@ -41,7 +41,7 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Battle Quiz – UC Game | uc-quiz/ | com.battlequiz.battle_quiz | |
 | Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | live (real ads, v1.0.15) |
 | ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlinkpc | live ads, website APK v1.7.0; Play closed testing |
-| SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
+| SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | closed testing (real ads since 1.5.1) |
 | SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | live ads (Play Store coming soon) |
 | Karachi Jobs : Job Search | repo `Karachi-Jobs-Job-Search` (docs/) | com.syedtechdevelopers.karachijobs | coming soon (app not built yet) |
 | Dress Up Rose: Fashion Show | repo `Lisa-and-Rose-Dressup` (root) | com.syedtechdevelopers.lisarosedressup | live ads, website APK v1.14; Play Store listing in progress |
