@@ -44,5 +44,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
 | SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | testing (test ads) |
 | Karachi Jobs : Job Search | repo `Karachi-Jobs-Job-Search` (docs/) | com.syedtechdevelopers.karachijobs | coming soon (app not built yet) |
-| Dress Up Rose: Fashion Show | repo `Lisa-and-Rose-Dressup` (root) | com.syedtechdevelopers.lisarosedressup | testing (test ads) |
+| Dress Up Rose: Fashion Show | repo `Lisa-and-Rose-Dressup` (root) | com.syedtechdevelopers.lisarosedressup | live ads, website APK v1.14; Play Store listing in progress |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
