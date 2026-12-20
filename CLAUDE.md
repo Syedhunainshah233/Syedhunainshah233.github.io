@@ -40,7 +40,7 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Image Enhancer Pro – AI 4K | image-enhancer-pro/ | com.syedtechdevelopers.imageenhancerpro | live |
 | Battle Quiz – UC Game | uc-quiz/ | com.battlequiz.battle_quiz | |
 | Private Browser | repo `private-browser-policy` | com.syedtechdeveloper.privatebrowser | coming soon |
-| ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlinkpc | testing (test ads) |
+| ScreenLink - Mobile and Pc | repo `screenlink-website` (root) | com.syedtechdevelopers.screenlinkpc | live ads, website APK v1.7.0; Play closed testing |
 | SMH Signal Pro | repo `smh-signal-pro-policy` (root) | com.smhsignalpro.app | in review / testing |
 | SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | testing (test ads) |
 | Karachi Jobs : Job Search | repo `Karachi-Jobs-Job-Search` (docs/) | com.syedtechdevelopers.karachijobs | coming soon (app not built yet) |
