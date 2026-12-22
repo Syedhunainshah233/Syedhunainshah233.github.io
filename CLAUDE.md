@@ -45,4 +45,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | SEOtube Pro | repo `SEOtube-Pro` (docs/) | com.syedtechdevelopers.seotubepro | live ads (Play Store coming soon) |
 | Karachi Jobs : Job Search | repo `Karachi-Jobs-Job-Search` (docs/) | com.syedtechdevelopers.karachijobs | coming soon (app not built yet) |
 | Dress Up Rose: Fashion Show | repo `Lisa-and-Rose-Dressup` (root) | com.syedtechdevelopers.lisarosedressup | live ads, website APK v1.14; Play Store listing in progress |
+| Dress Up Romi: Fashion Show Season 2 | Dress-Up-Romi/ (game repo is private) | com.syedtechdevelopers.dressupromi | coming soon (test builds only) |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
