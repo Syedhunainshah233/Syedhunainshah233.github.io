@@ -17,7 +17,7 @@
     </div>
     <div class="hero">
       <h1>Privacy Policy</h1>
-      <p>Tank Storm · Effective 24 December 2026</p>
+      <p>Tank Storm · Effective 26 December 2026</p>
     </div>
   </div>
 </header>
@@ -28,16 +28,31 @@
     <h2>1. In short</h2>
     <ul>
       <li>There is no account. We do not ask for your name, email, phone number, contacts or precise location.</li>
-      <li>Your game progress stays on your phone. We have no server that receives it.</li>
+      <li>Your game progress stays on your phone.</li>
+      <li>Online 1 VS 1 battles use a game server for the time of the battle, with a random player ID and a battle name made up by the game (section 3).</li>
       <li>The game shows ads. Our ad partners collect some device data, described below.</li>
     </ul>
 
     <h2>2. Data stored on your phone</h2>
-    <p>The game saves your mission number, wins, coins, diamonds, tanks, installed parts, extra ammo, last daily check-in and your settings for sound, vibration, screen shake and graphics.</p>
+    <p>The game saves your mission number, wins, coins, diamonds, tanks, installed parts, extra ammo, last daily check-in, daily missions, rank, 1 VS 1 results, battle name and your settings for sound, vibration, screen shake and graphics.</p>
 
-    <p>The game works only with an internet connection. To check it, the game requests a tiny test page from Google and, if that fails, from our website, which is hosted by GitHub. We send no player data with this request. As with any web request, these services see your IP address.</p>
+    <p>From version 1.3.0, missions and Bluetooth battles work without the internet. Online battles, ads and claiming daily prizes need it. To check the connection, the game requests a tiny test page from Google and, if that fails, from our website, which is hosted by GitHub. We send no player data with this request. As with any web request, these services see your IP address.</p>
 
-    <h2>3. Data collected by ad partners</h2>
+    <h2>3. Online 1 VS 1 battles</h2>
+    <p>From version 1.3.0 you can fight online. This part runs on <b>Google Firebase</b> (Authentication and Realtime Database, stored in Singapore). It is used only when you open an online battle or a friend code battle. Firebase receives:</p>
+    <ul>
+      <li>A random player ID that Firebase creates for the game on your phone. It contains no name, email or phone number</li>
+      <li>Your battle name, which the game makes up from a list (you cannot type your own), your tank, its parts and your rank</li>
+      <li>Your moves and shots in that battle</li>
+      <li>Your IP address, as with any internet connection</li>
+    </ul>
+    <p>We use this only to find an opponent, run the battle and keep the server safe, never for ads. Your opponent sees your battle name, tank, parts, rank and moves. There is no chat. The battle data is removed when the battle ends; if a connection breaks, it stays until that battle room is used again. The random ID is deleted automatically after 30 days. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
+    <p><b>Computer opponents:</b> if no player is free, or all battle rooms are full, a computer-controlled opponent (a bot) with a made-up name takes the place of a player. The game does not mark these opponents during the battle. Battles against a bot run on your phone only.</p>
+
+    <h2>4. Bluetooth battles</h2>
+    <p>In a Bluetooth battle two phones close to each other connect directly. They exchange the battle name, tank, parts, rank and moves with each other. Nothing from a Bluetooth battle is sent to us or to a server. Phones nearby that search for a battle can see your battle name, tank and rank while you are hosting.</p>
+
+    <h2>5. Data collected by ad partners</h2>
     <p>Ads are provided by <b>Google AdMob</b> and its mediation partners, including <b>Unity Ads</b>. These partners may automatically collect:</p>
     <ul>
       <li>Device identifiers, such as the Android advertising ID and app set ID</li>
@@ -53,38 +68,41 @@
       <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Game Player and App User Privacy Policy</a></li>
     </ul>
 
-    <h2>4. Permissions</h2>
+    <h2>6. Permissions</h2>
     <ul>
-      <li><b>Internet and network state:</b> to check that the phone is online and to load ads.</li>
+      <li><b>Internet and network state:</b> to check that the phone is online, for online battles and to load ads.</li>
+      <li><b>Nearby devices (Bluetooth), Android 12 and newer:</b> to find and connect the other phone in a Bluetooth battle. Asked only when you press HOST or JOIN.</li>
+      <li><b>Location, Android 11 and older only:</b> these Android versions require it to find Bluetooth devices. Asked only when you press HOST or JOIN. The game does not read, store or send your location.</li>
       <li><b>Vibration:</b> for hits and button taps. You can turn it off in Settings.</li>
       <li><b>Advertising ID and Android ad services:</b> used by the ad partners named above.</li>
       <li><b>Wake lock, foreground service and basic phone state:</b> added by the ad software so ads can load and play correctly. The game itself does not use them.</li>
     </ul>
 
-    <h2>5. Sharing</h2>
-    <p>We do not sell your personal data. The ad partners named above receive the data in section 3 directly from the game. The APK on our website is hosted by GitHub, which handles your download under its own <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">privacy statement</a>. If you get the game from Google Play, Google may give us general statistics and crash reports that do not tell us who you are.</p>
+    <h2>7. Sharing</h2>
+    <p>We do not sell your personal data. The ad partners named above receive the data in section 5 directly from the game. Google, as the provider of Firebase, processes the data in section 3 for us. The APK on our website is hosted by GitHub, which handles your download under its own <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">privacy statement</a>. If you get the game from Google Play, Google may give us general statistics and crash reports that do not tell us who you are.</p>
 
-    <h2>6. Your choices</h2>
+    <h2>8. Your choices</h2>
     <ul>
+      <li>Online and Bluetooth battles are optional. If you do not open them, none of the data in sections 3 and 4 is used.</li>
       <li>Reset or delete your advertising ID, or limit ad personalisation, in your Android settings under <b>Google → Ads</b> (the name can differ between phones).</li>
       <li>Where the law requires it, for example in the EEA, the UK and Switzerland, a consent message can be shown before ads. Where it applies, you can change your choice later in the game under <b>Settings → Ad choices</b>.</li>
       <li>Rewarded ads are optional. They play only after you choose one.</li>
     </ul>
 
-    <h2 id="delete">7. Keeping and deleting data</h2>
+    <h2 id="delete">9. Keeping and deleting data</h2>
     <p>Game data stays on your phone until you remove it. To delete it, clear the game's storage in Android settings (<b>Apps → Tank Storm → Storage → Clear data</b>) or uninstall the game.</p>
-    <p>We hold no player data on our side. Emails you send us are kept only as long as needed to help you, and you can ask us to delete them. Google and Unity keep the data they collect under their own policies.</p>
+    <p>Online battle data is removed as described in section 3, and the random player ID is deleted automatically after 30 days. We cannot link that ID to you. Emails you send us are kept only as long as needed to help you, and you can ask us to delete them. Google and Unity keep the data they collect under their own policies.</p>
 
-    <h2>8. Security</h2>
-    <p>Game data is kept in the game's private storage on your phone. Ad partners are responsible for protecting the data they collect and describe their measures in their own policies. No method of storage or transfer is completely secure.</p>
+    <h2>10. Security</h2>
+    <p>Game data is kept in the game's private storage on your phone. Online battles use an encrypted connection, and only the two players of a battle can read its moves. Ad partners are responsible for protecting the data they collect and describe their measures in their own policies. No method of storage or transfer is completely secure.</p>
 
-    <h2>9. Children</h2>
+    <h2>11. Children</h2>
     <p>The game is meant for players aged 13 and over and is not directed at children under 13. We do not knowingly collect personal data from children. The game asks for ads rated no higher than PG. If you believe a child has given us personal data, email us and we will delete it.</p>
 
-    <h2>10. Changes</h2>
+    <h2>12. Changes</h2>
     <p>If this policy changes, the new version will appear on this page with a new effective date.</p>
 
-    <h2>11. Contact</h2>
+    <h2>13. Contact</h2>
     <p>SyedTechdevelopers<br>Privacy questions and requests: <a href="mailto:syedhunainshah120@gmail.com">syedhunainshah120@gmail.com</a></p>
   </div>
 </main>
