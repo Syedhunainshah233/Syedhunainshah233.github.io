@@ -47,4 +47,5 @@ Follow these rules every time you create or edit an app page, privacy policy, te
 | Dress Up Rose: Fashion Show | repo `Lisa-and-Rose-Dressup` (root) | com.syedtechdevelopers.lisarosedressup | live ads, website APK v1.14; Play Store listing in progress |
 | Dress Up Romi: Fashion Show Season 2 | Dress-Up-Romi/ (game repo is private) | com.syedtechdevelopers.dressupromi | live ads build ready (v1.0); Play Store listing not started |
 | Tank Storm | tank-storm/ (game repo `tank-storm`; APK in branch `apk-tank-storm` of this repo) | com.syedtechdevelopers.tankstorm | live ads, website APK v1.1.1 (build 11) signed with the private release key; needs internet to play; Play Store listing not started |
+| Skybound : Plane Evolution | repo `Skybound-Plane-Evolution` (root) | com.syedtechdevelopers.skyboundplaneevolution | pages live, app not on Play Store yet |
 | Free Wallpaper | free-wallpaper/ | — | paused (owner plans to continue later; keep pages, do not delete) |
